@@ -7,15 +7,6 @@
 <h1 align="center">Hi，我是heyiwen02</h1>
 <h3 align="center">目前在百度任职测试开发工程师</h3>
 
-<!-- 访客计数徽章（可选） -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=你的用户名&label=访客数&color=0e75b6&style=flat" alt="访客计数" />
-</p>
-
-<!-- 有趣的动图 -->
-<p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" />
-</p>
 
 ---
 <!-- 分割线，以下是“关于我”部分 -->
